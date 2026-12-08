@@ -27,7 +27,7 @@ function Display() {
 
      if (Titles3.length !== 0) {
 
-        for (let x = 0; x < 5; x++){
+        for (let x = 0; x < 5; x++) {
             const div = document.getElementById('example');
             SavedCards.removeChild(div);
         }
