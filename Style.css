@@ -91,7 +91,11 @@ body {
     position: absolute;
     margin-top: 120px;
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(150px, auto));
+    grid-template-areas: 
+    "A A B "
+    "C C C "
+    "D E E ";
+    grid-template-columns: repeat(auto-fit, minmax(130px, auto));
     left: 20px;
     right: 250px;
     column-gap: 250px;
@@ -109,10 +113,9 @@ body {
 }
 
 .a {
-    grid-column: 1;
-    grid-row: 1;
-    max-width: 880px;
-    min-width: 880px;
+    grid-area: A;
+    max-width: 750px;
+    min-width: 750px;
     max-height: 600px;
     min-height: 150px;
 }
@@ -123,8 +126,7 @@ body {
 }
 
 .b {
-    grid-column: 3;
-    grid-row: 1;
+    grid-area: B;
 }
 
 .b #box {
@@ -132,10 +134,9 @@ body {
 }
 
 .c {
-    grid-column: 1;
-    grid-row: 3;
-    max-width: 1380px;
-    min-width: 1380px;
+    grid-area: C; 
+    max-width: 1320px;
+    min-width: 1320px;
     max-height: 600px;
     min-height: 150px;
 }
@@ -146,9 +147,7 @@ body {
 }
 
 .d {
-    grid-column: 1;
-    grid-row: 4;
-    
+    grid-area: D;
 }
 
 .d #box {
@@ -156,12 +155,11 @@ body {
 }
 
 .e {
-    grid-column: 2;
-    grid-row: 4;
-    max-width: 880px;
-    min-width: 880px;
+    grid-area: E;
+    max-width: 750px;
+    min-width: 750px;
     max-height: 600px;
-    min-height: 150px; 
+    min-height: 150px;
 }
 
 .e #box {
@@ -329,6 +327,10 @@ body {
 
     .grid {
         margin-top: 65px;
+        grid-template-areas: 
+        "A A B "
+        "C C C "
+        "D E E ";
         left: 30px;
         right: 50px;
         column-gap: 30px;
@@ -346,6 +348,7 @@ body {
     }
 
     .a {
+        grid-area: A;
         min-width: 440px;
         max-width: 440px;
         max-height: 325px;
@@ -358,6 +361,7 @@ body {
     }
 
     .b {
+        grid-area: B;
         min-width: 200px;
         max-width: 200px;
         max-height: 325px;
@@ -370,6 +374,7 @@ body {
     }
 
     .c {
+        grid-area: C;
         min-width: 690px;
         max-width: 690px;
         max-height: 325px;
@@ -377,6 +382,7 @@ body {
     }
 
     .d {
+        grid-area: D;
         min-width: 200px;
         max-width: 200px;
         max-height: 325px;
@@ -389,6 +395,7 @@ body {
     }
 
     .e {
+        grid-area: E;
         min-width: 440px;
         max-width: 440px;
         max-height: 325px;
@@ -544,6 +551,12 @@ body {
         column-gap: 250px;
         row-gap: 20px;
         padding-bottom: 20%;
+        grid-template-areas: 
+        "A"
+        "B"
+        "C"
+        "D"
+        "E";
     }
 
     .grid #box {
@@ -555,8 +568,7 @@ body {
     }
 
     .a {
-        grid-column: 1 ;
-        grid-row: 1;
+        grid-area: A;
         max-width: 190px;
         min-width: 190px;
     }
@@ -567,8 +579,7 @@ body {
     }
 
     .b {
-        grid-column: 1 ;
-        grid-row: 2;
+        grid-area: B;
         width: 190px;
         max-height: 200px;
         min-height: 60px;
@@ -580,20 +591,17 @@ body {
     }
 
     .c {
-        grid-column: 1;
-        grid-row: 3;
+        grid-area: C;
         max-width: 190px;
         min-width: 190px; 
     } 
 
     .d {
-        grid-column: 1;
-        grid-row: 4; 
+        grid-area: D;
     } 
 
     .e {
-        grid-column: 1;
-        grid-row: 5;
+        grid-area: E;
         max-width: 190px;
         min-width: 190px; 
     }
